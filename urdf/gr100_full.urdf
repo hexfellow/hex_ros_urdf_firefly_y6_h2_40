@@ -12,7 +12,7 @@
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://hex_ros_urdf_firefly_y6/meshes/base_link.STL" />
+                <mesh filename="package://hex_ros_urdf_firefly_y6_h2_40/meshes/base_link.STL" />
             </geometry>
             <material name="">
                 <color rgba="0.64706 0.64706 0.64706 1" />
@@ -21,7 +21,7 @@
         <collision>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://hex_ros_urdf_firefly_y6/meshes/base_link.STL" />
+                <mesh filename="package://hex_ros_urdf_firefly_y6_h2_40/meshes/base_link.STL" />
             </geometry>
         </collision>
     </link>
@@ -35,7 +35,7 @@
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://hex_ros_urdf_firefly_y6/meshes/link_1.STL" />
+                <mesh filename="package://hex_ros_urdf_firefly_y6_h2_40/meshes/link_1.STL" />
             </geometry>
             <material name="">
                 <color rgba="1 1 1 1" />
@@ -44,7 +44,7 @@
         <collision>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://hex_ros_urdf_firefly_y6/meshes/link_1.STL" />
+                <mesh filename="package://hex_ros_urdf_firefly_y6_h2_40/meshes/link_1.STL" />
             </geometry>
         </collision>
     </link>
@@ -65,7 +65,7 @@
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://hex_ros_urdf_firefly_y6/meshes/link_2.STL" />
+                <mesh filename="package://hex_ros_urdf_firefly_y6_h2_40/meshes/link_2.STL" />
             </geometry>
             <material name="">
                 <color rgba="1 1 1 1" />
@@ -74,7 +74,7 @@
         <collision>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://hex_ros_urdf_firefly_y6/meshes/link_2.STL" />
+                <mesh filename="package://hex_ros_urdf_firefly_y6_h2_40/meshes/link_2.STL" />
             </geometry>
         </collision>
     </link>
@@ -95,7 +95,7 @@
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://hex_ros_urdf_firefly_y6/meshes/link_3.STL" />
+                <mesh filename="package://hex_ros_urdf_firefly_y6_h2_40/meshes/link_3.STL" />
             </geometry>
             <material name="">
                 <color rgba="1 1 1 1" />
@@ -104,7 +104,7 @@
         <collision>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://hex_ros_urdf_firefly_y6/meshes/link_3.STL" />
+                <mesh filename="package://hex_ros_urdf_firefly_y6_h2_40/meshes/link_3.STL" />
             </geometry>
         </collision>
     </link>
@@ -125,7 +125,7 @@
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://hex_ros_urdf_firefly_y6/meshes/link_4.STL" />
+                <mesh filename="package://hex_ros_urdf_firefly_y6_h2_40/meshes/link_4.STL" />
             </geometry>
             <material name="">
                 <color rgba="1 1 1 1" />
@@ -134,7 +134,7 @@
         <collision>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://hex_ros_urdf_firefly_y6/meshes/link_4.STL" />
+                <mesh filename="package://hex_ros_urdf_firefly_y6_h2_40/meshes/link_4.STL" />
             </geometry>
         </collision>
     </link>
@@ -155,7 +155,7 @@
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://hex_ros_urdf_firefly_y6/meshes/link_5.STL" />
+                <mesh filename="package://hex_ros_urdf_firefly_y6_h2_40/meshes/link_5.STL" />
             </geometry>
             <material name="">
                 <color rgba="1 1 1 1" />
@@ -164,7 +164,7 @@
         <collision>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://hex_ros_urdf_firefly_y6/meshes/link_5.STL" />
+                <mesh filename="package://hex_ros_urdf_firefly_y6_h2_40/meshes/link_5.STL" />
             </geometry>
         </collision>
     </link>
@@ -185,7 +185,7 @@
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://hex_ros_urdf_firefly_y6/meshes/gr100_base_link.STL" />
+                <mesh filename="package://hex_ros_urdf_firefly_y6_h2_40/meshes/gr100_base_link.STL" />
             </geometry>
             <material name="">
                 <color rgba="1 1 1 1" />
@@ -194,7 +194,7 @@
         <collision>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://hex_ros_urdf_firefly_y6/meshes/gr100_base_link.STL" />
+                <mesh filename="package://hex_ros_urdf_firefly_y6_h2_40/meshes/gr100_base_link.STL" />
             </geometry>
         </collision>
     </link>
@@ -215,7 +215,7 @@
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://hex_ros_urdf_firefly_y6/meshes/gr100_link_1.STL" />
+                <mesh filename="package://hex_ros_urdf_firefly_y6_h2_40/meshes/gr100_link_1.STL" />
             </geometry>
             <material name="">
                 <color rgba="1 1 1 1" />
@@ -224,7 +224,7 @@
         <collision>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://hex_ros_urdf_firefly_y6/meshes/gr100_link_1.STL" />
+                <mesh filename="package://hex_ros_urdf_firefly_y6_h2_40/meshes/gr100_link_1.STL" />
             </geometry>
         </collision>
     </link>
@@ -245,7 +245,7 @@
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://hex_ros_urdf_firefly_y6/meshes/gr100_link_2.STL" />
+                <mesh filename="package://hex_ros_urdf_firefly_y6_h2_40/meshes/gr100_link_2.STL" />
             </geometry>
             <material name="">
                 <color rgba="1 1 1 1" />
@@ -254,7 +254,7 @@
         <collision>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://hex_ros_urdf_firefly_y6/meshes/gr100_link_2.STL" />
+                <mesh filename="package://hex_ros_urdf_firefly_y6_h2_40/meshes/gr100_link_2.STL" />
             </geometry>
         </collision>
     </link>

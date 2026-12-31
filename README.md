@@ -1,23 +1,29 @@
-# hex_ros_urdf_firefly_y6
+# hex_ros_urdf_firefly_y6_h2_40
 
 A dual ROS1/ROS2 URDF package for the Firefly Y6 6-DOF serial manipulator robot model, with optional GR100 gripper.
 
 ## Structure
 
 ```
-hex_ros_urdf_firefly_y6/
+hex_ros_urdf_firefly_y6_h2_40/
 ├── CMakeLists.txt            # Auto-detect ROS version, install assets
 ├── package.xml               # Dual ROS1/ROS2 dependencies
 ├── config/
-│   ├── ros1/display.rviz     # RViz1 configuration
-│   └── ros2/display.rviz     # RViz2 configuration
+│   ├── ros1/
+│   │   ├── display.rviz      # RViz1 configuration for the display launches
+│   │   └── rviz.rviz         # RViz1 configuration for rviz.launch
+│   └── ros2/
+│       ├── display.rviz      # RViz2 configuration for the display launches
+│       └── rviz.rviz         # RViz2 configuration for rviz.launch.py
 ├── launch/
 │   ├── ros1/
 │   │   ├── display_empty.launch  # Visualize arm-only robot in RViz
-│   │   └── display_gr100.launch  # Visualize arm+gripper robot in RViz
+│   │   ├── display_gr100.launch  # Visualize arm+gripper robot in RViz
+│   │   └── rviz.launch           # Model display for robot nodes (rviz:=true)
 │   └── ros2/
 │       ├── display_empty.launch.py  # Visualize arm-only robot in RViz2
-│       └── display_gr100.launch.py  # Visualize arm+gripper robot in RViz2
+│       ├── display_gr100.launch.py  # Visualize arm+gripper robot in RViz2
+│       └── rviz.launch.py           # Model display for robot nodes (rviz:=true)
 ├── meshes/                   # STL mesh assets
 ├── urdf/
 │   ├── empty.urdf            # 6-DOF arm (no gripper)
@@ -34,20 +40,20 @@ Three robot model variants are available:
 
 ```bash
 # Arm only (6-DOF, no gripper)
-roslaunch hex_ros_urdf_firefly_y6 display_empty.launch
+roslaunch hex_ros_urdf_firefly_y6_h2_40 display_empty.launch
 
 # Arm + GR100 gripper (full actuation, display_gr100.launch uses gr100_full.urdf by default)
-roslaunch hex_ros_urdf_firefly_y6 display_gr100.launch
+roslaunch hex_ros_urdf_firefly_y6_h2_40 display_gr100.launch
 ```
 
 ### ROS2
 
 ```bash
 # Arm only (6-DOF, no gripper)
-ros2 launch hex_ros_urdf_firefly_y6 display_empty.launch.py
+ros2 launch hex_ros_urdf_firefly_y6_h2_40 display_empty.launch.py
 
 # Arm + GR100 gripper (full actuation, display_gr100.launch.py uses gr100_full.urdf by default)
-ros2 launch hex_ros_urdf_firefly_y6 display_gr100.launch.py
+ros2 launch hex_ros_urdf_firefly_y6_h2_40 display_gr100.launch.py
 ```
 
 ## Robot Model

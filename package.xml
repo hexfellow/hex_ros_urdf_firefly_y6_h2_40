@@ -1,13 +1,14 @@
 <?xml version="1.0"?>
 <package format="3">
-    <name>hex_ros_urdf_firefly_y6</name>
+    <name>hex_ros_urdf_firefly_y6_h2_40</name>
     <version>0.1.0</version>
-    <description>The hex_ros_urdf_firefly_y6 package</description>
+    <description>The hex_ros_urdf_firefly_y6_h2_40 package</description>
     <maintainer email="dzr159@gmail.com">Dong Zhaorui</maintainer>
     <license>Apache 2.0</license>
 
     <buildtool_depend condition="$ROS_VERSION == 1">catkin</buildtool_depend>
     <depend condition="$ROS_VERSION == 1">roslaunch</depend>
+    <depend condition="$ROS_VERSION == 1">xacro</depend>
     <depend condition="$ROS_VERSION == 1">joint_state_publisher</depend>
     <depend condition="$ROS_VERSION == 1">joint_state_publisher_gui</depend>
     <depend condition="$ROS_VERSION == 1">robot_state_publisher</depend>
